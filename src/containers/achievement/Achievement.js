@@ -3,6 +3,7 @@ import "./Achievement.scss";
 import AchievementCard from "../../components/achievementCard/AchievementCard";
 import {achievementSection} from "../../portfolio";
 import {Fade} from "react-reveal";
+import emoji from "react-easy-emoji";
 import StyleContext from "../../contexts/StyleContext";
 export default function Achievement() {
   const {isDark} = useContext(StyleContext);
@@ -21,7 +22,7 @@ export default function Achievement() {
                   : "heading achievement-heading"
               }
             >
-              {achievementSection.title}
+              {emoji(achievementSection.title)}
             </h1>
             <p
               className={
@@ -30,7 +31,7 @@ export default function Achievement() {
                   : "subTitle achievement-subtitle"
               }
             >
-              {achievementSection.subtitle}
+              {emoji(achievementSection.subtitle)}
             </p>
           </div>
           <div className="achievement-cards-div">

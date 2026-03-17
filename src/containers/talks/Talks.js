@@ -3,6 +3,7 @@ import "./Talks.scss";
 import TalkCard from "../../components/talkCard/TalkCard";
 import {talkSection} from "../../portfolio";
 import {Fade} from "react-reveal";
+import emoji from "react-easy-emoji";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function Talks() {
@@ -22,7 +23,7 @@ export default function Talks() {
                 : "subTitle talk-header-subtitle"
             }
           >
-            {talkSection.subtitle}
+            {emoji(talkSection.subtitle)}
           </p>
           {talkSection.talks.map((talk, i) => {
             return (

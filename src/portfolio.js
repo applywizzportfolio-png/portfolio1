@@ -2,15 +2,16 @@
 
 // To change portfolio colors globally go to the  _globalColor.scss file
 
-import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
 
 // Splash Screen
 
 const splashScreen = {
+  // AI_EDITABLE_START
   enabled: true, // set false to disable splash screen
   animation: splashAnimation,
   duration: 2000 // Set animation duration as per your animation
+  // AI_EDITABLE_END
 };
 
 // Summary And Greeting Section
@@ -20,19 +21,21 @@ const illustration = {
 };
 
 const greeting = {
+  // AI_EDITABLE_START
   username: "Saad Pasta",
   title: "Hi all, I'm Saad",
-  subTitle: emoji(
-    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
-  ),
+  subTitle:
+    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks.",
   resumeLink:
     "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
+  // AI_EDITABLE_START
   github: "https://github.com/saadpasta",
   linkedin: "https://www.linkedin.com/in/saadpasta/",
   gmail: "saadpasta70@gmail.com",
@@ -43,21 +46,19 @@ const socialMediaLinks = {
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
   display: true // Set true to display this section, defaults to false
+  // AI_EDITABLE_END
 };
 
 // Skills Section
 
 const skillsSection = {
+  // AI_EDITABLE_START
   title: "What I do",
   subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
   skills: [
-    emoji(
-      "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"
-    ),
-    emoji("⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks"),
-    emoji(
-      "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
-    )
+    "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications",
+    "⚡ Progressive Web Applications ( PWA ) in normal and SPA Stacks",
+    "⚡ Integration of third party services such as Firebase/ AWS / Digital Ocean"
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
@@ -118,11 +119,13 @@ https://fontawesome.com/icons?d=gallery */
     }
   ],
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Education Section
 
 const educationInfo = {
+  // AI_EDITABLE_START
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
@@ -145,11 +148,13 @@ const educationInfo = {
       descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
     }
   ]
+  // AI_EDITABLE_END
 };
 
 // Your top 3 proficient stacks/tech experience
 
 const techStack = {
+  // AI_EDITABLE_START
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
@@ -166,11 +171,13 @@ const techStack = {
     }
   ],
   displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  // AI_EDITABLE_END
 };
 
 // Work experience section
 
 const workExperiences = {
+  // AI_EDITABLE_START
   display: true, //Set it to true to show workExperiences Section
   experience: [
     {
@@ -199,19 +206,23 @@ const workExperiences = {
       desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
     }
   ]
+  // AI_EDITABLE_END
 };
 
 /* Your Open Source Section to View Your Github Pinned Projects
 To know how to get github key look at readme.md */
 
 const openSource = {
+  // AI_EDITABLE_START
   showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Some big projects you have worked on
 
 const bigProjects = {
+  // AI_EDITABLE_START
   title: "Big Projects",
   subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
   projects: [
@@ -240,13 +251,15 @@ const bigProjects = {
     }
   ],
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Achievement Section
 // Include certificates, talks etc
 
 const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
+  // AI_EDITABLE_START
+  title: "Achievements And Certifications 🏆 ",
   subtitle:
     "Achievements, Certifications, Award Letters and Some Cool Stuff that I have done !",
 
@@ -301,11 +314,13 @@ const achievementSection = {
     }
   ],
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Blogs Section
 
 const blogSection = {
+  // AI_EDITABLE_START
   title: "Blogs",
   subtitle:
     "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
@@ -325,15 +340,15 @@ const blogSection = {
     }
   ],
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Talks Sections
 
 const talkSection = {
+  // AI_EDITABLE_START
   title: "TALKS",
-  subtitle: emoji(
-    "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅"
-  ),
+  subtitle: "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅",
 
   talks: [
     {
@@ -344,12 +359,14 @@ const talkSection = {
     }
   ],
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Podcast Section
 
 const podcastSection = {
-  title: emoji("Podcast 🎙️"),
+  // AI_EDITABLE_START
+  title: "Podcast 🎙️",
   subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
 
   // Please Provide with Your Podcast embeded Link
@@ -357,33 +374,61 @@ const podcastSection = {
     "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
   ],
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 // Resume Section
 const resumeSection = {
+  // AI_EDITABLE_START
   title: "Resume",
   subtitle: "Feel free to download my resume",
 
   // Please Provide with Your Podcast embeded Link
   display: true // Set false to hide this section, defaults to true
+  // AI_EDITABLE_END
 };
 
 const contactInfo = {
-  title: emoji("Contact Me ☎️"),
+  // AI_EDITABLE_START
+  title: "Contact Me ☎️",
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
   number: "+92-0000000000",
   email_address: "saadpasta70@gmail.com"
+  // AI_EDITABLE_END
 };
 
 // Twitter Section
 
 const twitterDetails = {
+  // AI_EDITABLE_START
   userName: "twitter", //Replace "twitter" with your twitter username without @
   display: true // Set true to display this section, defaults to false
+  // AI_EDITABLE_END
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = false; // AI_EDITABLE
+
+export const footerInfo = {
+  // AI_EDITABLE_START
+  message: "Made with ❤️ by DeveloperFolio Team",
+  themeBy: "developerFolio",
+  themeLink: "https://github.com/saadpasta/developerFolio"
+  // AI_EDITABLE_END
+};
+
+export const seo = {
+  // AI_EDITABLE_START
+  title: "Saad Pasta | Developer Portfolio",
+  description:
+    "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks.",
+  og: {
+    title: "Saad Pasta Portfolio",
+    type: "website",
+    url: "https://saadpasta.github.io/"
+  }
+  // AI_EDITABLE_END
+};
 
 export {
   illustration,

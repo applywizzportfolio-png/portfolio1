@@ -1,4 +1,5 @@
 import React, {useContext} from "react";
+import emoji from "react-easy-emoji";
 import "./Skills.scss";
 import SoftwareSkill from "../../components/softwareSkills/SoftwareSkill";
 import {illustration, skillsSection} from "../../portfolio";
@@ -55,7 +56,7 @@ export default function Skills() {
                         : "subTitle skills-text"
                     }
                   >
-                    {skills}
+                    {emoji(skills)}
                   </p>
                 );
               })}

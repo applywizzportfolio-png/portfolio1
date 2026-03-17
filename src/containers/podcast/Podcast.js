@@ -2,6 +2,7 @@ import React, {useContext} from "react";
 import "./Podcast.scss";
 import {podcastSection} from "../../portfolio";
 import {Fade} from "react-reveal";
+import emoji from "react-easy-emoji";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function Podcast() {
@@ -17,7 +18,7 @@ export default function Podcast() {
     <Fade bottom duration={1000} distance="20px">
       <div className="main">
         <div className="podcast-header">
-          <h1 className="podcast-header-title">{podcastSection.title}</h1>
+          <h1 className="podcast-header-title">{emoji(podcastSection.title)}</h1>
           <p
             className={
               isDark
@@ -25,7 +26,7 @@ export default function Podcast() {
                 : "subTitle podcast-header-subtitle"
             }
           >
-            {podcastSection.subtitle}
+            {emoji(podcastSection.subtitle)}
           </p>
         </div>
         <div className="podcast-main-div">

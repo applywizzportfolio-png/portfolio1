@@ -1,4 +1,5 @@
 import React, {useState, createRef} from "react";
+import emoji from "react-easy-emoji";
 import "./ExperienceCard.scss";
 import ColorThief from "colorthief";
 
@@ -24,7 +25,7 @@ export default function ExperienceCard({cardInfo, isDark}) {
             key={i}
             className={isDark ? "subTitle dark-mode-text" : "subTitle"}
           >
-            {item}
+            {emoji(item)}
           </li>
         ))
       : null;
@@ -55,7 +56,7 @@ export default function ExperienceCard({cardInfo, isDark}) {
               : "experience-text-role"
           }
         >
-          {cardInfo.role}
+          {emoji(cardInfo.role)}
         </h5>
         <h5
           className={
@@ -73,7 +74,7 @@ export default function ExperienceCard({cardInfo, isDark}) {
               : "subTitle experience-text-desc"
           }
         >
-          {cardInfo.desc}
+          {emoji(cardInfo.desc)}
         </p>
         <ul>
           <GetDescBullets descBullets={cardInfo.descBullets} isDark={isDark} />

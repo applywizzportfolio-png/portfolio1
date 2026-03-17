@@ -1,5 +1,6 @@
 import React, {createRef, useContext} from "react";
 import {Fade, Slide} from "react-reveal";
+import emoji from "react-easy-emoji";
 import "./EducationCard.scss";
 import StyleContext from "../../contexts/StyleContext";
 
@@ -10,7 +11,7 @@ export default function EducationCard({school}) {
     return descBullets
       ? descBullets.map((item, i) => (
           <li key={i} className="subTitle">
-            {item}
+            {emoji(item)}
           </li>
         ))
       : null;
@@ -45,7 +46,7 @@ export default function EducationCard({school}) {
                     : "education-text-subHeader"
                 }
               >
-                {school.subHeader}
+                {emoji(school.subHeader)}
               </h5>
               <p
                 className={`${
@@ -54,7 +55,7 @@ export default function EducationCard({school}) {
               >
                 {school.duration}
               </p>
-              <p className="education-text-desc">{school.desc}</p>
+              <p className="education-text-desc">{emoji(school.desc)}</p>
               <div className="education-text-bullets">
                 <ul>
                   <GetDescBullets descBullets={school.descBullets} />

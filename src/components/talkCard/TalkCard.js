@@ -1,5 +1,6 @@
 import React from "react";
 import "./TalkCard.scss";
+import emoji from "react-easy-emoji";
 
 export default function TalkCard({talkDetails}) {
   return (
@@ -11,8 +12,8 @@ export default function TalkCard({talkDetails}) {
           }
         >
           <div className="diagonal-fill"></div>
-          <div className="talk-card-title">{talkDetails.title}</div>
-          <p className="talk-card-subtitle">{talkDetails.subtitle}</p>
+          <div className="talk-card-title">{emoji(talkDetails.title)}</div>
+          <p className="talk-card-subtitle">{emoji(talkDetails.subtitle)}</p>
 
           <div className="card-footer-button-div">
             <a href={talkDetails.slides_url} target="_" className="talk-button">

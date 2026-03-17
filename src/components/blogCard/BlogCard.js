@@ -1,5 +1,6 @@
 import React from "react";
 import "./BlogCard.scss";
+import emoji from "react-easy-emoji";
 
 export default function BlogCard({blog, isDark}) {
   function openUrlInNewTab(url, name) {
@@ -21,10 +22,10 @@ export default function BlogCard({blog, isDark}) {
           href="#blog"
         >
           <h3 className={isDark ? "small-dark blog-title" : "blog-title"}>
-            {blog.title}
+            {emoji(blog.title)}
           </h3>
           <p className={isDark ? "small-dark small" : "small"}>
-            {blog.description}
+            {emoji(blog.description)}
           </p>
           <div className="go-corner">
             <div className="go-arrow">→</div>

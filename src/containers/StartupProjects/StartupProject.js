@@ -2,6 +2,7 @@ import React, {useContext} from "react";
 import "./StartupProjects.scss";
 import {bigProjects} from "../../portfolio";
 import {Fade} from "react-reveal";
+import emoji from "react-easy-emoji";
 import StyleContext from "../../contexts/StyleContext";
 
 export default function StartupProject() {
@@ -21,7 +22,7 @@ export default function StartupProject() {
     <Fade bottom duration={1000} distance="20px">
       <div className="main" id="projects">
         <div>
-          <h1 className="skills-heading">{bigProjects.title}</h1>
+          <h1 className="skills-heading">{emoji(bigProjects.title)}</h1>
           <p
             className={
               isDark
@@ -29,7 +30,7 @@ export default function StartupProject() {
                 : "subTitle project-subtitle"
             }
           >
-            {bigProjects.subtitle}
+            {emoji(bigProjects.subtitle)}
           </p>
 
           <div className="projects-container">
@@ -56,14 +57,14 @@ export default function StartupProject() {
                     <h5
                       className={isDark ? "dark-mode card-title" : "card-title"}
                     >
-                      {project.projectName}
+                      {emoji(project.projectName)}
                     </h5>
                     <p
                       className={
                         isDark ? "dark-mode card-subtitle" : "card-subtitle"
                       }
                     >
-                      {project.projectDesc}
+                      {emoji(project.projectDesc)}
                     </p>
                     {project.footerLink ? (
                       <div className="project-card-footer">
